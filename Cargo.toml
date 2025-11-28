@@ -1,0 +1,14 @@
+[package]
+name = "nushell-embed-stor-bug"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+nu-cli = {version = "0.108", features = ["sqlite"]}
+nu-command = {version = "0.108", features = ["sqlite"]}
+nu-protocol = {version="0.108", features = ["sqlite"]}
+nu-cmd-lang = {version="0.108"}
+nu-engine = {version="0.108"}
+nu-parser = {version="0.108"}
+nu-utils = {version="0.108"}
+nu-std = {version="0.108"}
